@@ -1,0 +1,2 @@
+Rulett-reframe is a modern 2021 re-creation of Commodore 64 game I made in 1987 and that was published in MikroBitti magazine in 1988.
+See [my blog-post on the original Commodore 64 version](https://buildingprograms.blogspot.com/2021/08/blast-from-my-commodore64-past.html)
